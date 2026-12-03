@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+numpy
+scikit-learn
+tensorflow>=2.16.1
+keras>=3.0.0
+joblib
